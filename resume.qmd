@@ -1,89 +1,46 @@
+# Derek Gelvez
+
+208 970 2534 | [derekgelveza@gmail.com](mailto:derekgelveza@gmail.com) | [linkedin.com/in/derekgelveza](https://www.linkedin.com/in/derekgelveza/) | [github.com/derekgelveza](https://github.com/derekgelveza)
+
 ---
-layout: cv
-title: Isaac Newtons's CV
----
-# Isaac Newton
-Physicist, Mathematician, Cambridge professor.
-
-<div id="webaddress">
-<a href="isaac@applesdofall.org">isaac@applesdofall.org</a>
-| <a href="http://en.wikipedia.org/wiki/Isaac_Newton">My wikipedia page</a>
-</div>
-
-
-## Currently
-
-Standing on the shoulders of giants
-
-### Specialized in
-
-Laws of motion, gravitation, minting coins, disliking [Robert Hooke](http://en.wikipedia.org/wiki/Robert_Hooke)
-
-
-### Research interests
-
-Cooling, power series, optics, alchemy, planetary motions, apples.
-
 
 ## Education
 
-`1654-1660`
-__The King's School, Grantham.__
+**Bachelor of Computer Science | Minor in Philosophy** — Expected Graduation December 2028
+*Brigham Young University - Idaho* — *Rexburg, Idaho*
 
-`June 1661 - now`
-__Trinity College, Cambridge__
+- Concentration: Backend Development and Machine Learning
 
-- Sizar
+---
 
-`1667 - death`
-__Trinity College, Cambridge__
+## Projects
 
-- Fellow
+### Fitness Tracking and Goals Web App | Django, Python, JavaScript
 
+- Developed a fitness tracking web app to address the challenge of individuals struggling to set and stay accountable to goals. The application enables creation of personalized fitness and calorie targets, provides a clear and tangible way to monitor progress, and stores user data to support consistent monitoring and goal adjustment over time
 
+### OurPlan | Java, JavaScript, Spring Boot, React Native, PostgreSQL, Supabase
 
-## Awards
+- Developed a cross-platform mobile app to address the challenge of families, friends, and teams struggling to stay coordinated on shared schedules and responsibilities. The application lets users share calendars, reminders, and tasks in one place, and is built with a Spring Boot backend and a React Native frontend, secured with Spring Security
 
-`2012`
-President, *Royal Society*, London, UK
+### E-Commerce Website | Java, JavaScript, Spring Boot
 
-Associate, *French Academy of Science*, Paris, France
+- Developed a responsive e-commerce web app to address the challenge of shoppers struggling to find and purchase products through cluttered, hard-to-navigate online stores. The application provides organized product listings, full cart functionality, and a clean, user-focused interface, and is built with a Spring Boot backend and a JavaScript frontend
 
+---
 
+## Experience
 
-## Publications
+### Law Clerk and Interpreter — September 2020 - December 2024
+*Wroblewski Law Office* — *Toronto, Canada*
 
-<!-- A list is also available [online](http://scholar.google.co.uk/citations?user=LTOTl0YAAAAJ) -->
+- Executed client preparation for immigration hearings alongside case managers and attorneys, translating legal procedures into accessible language to ensure clients were informed, contributing to a 9-month streak of successful case outcomes
+- Took initiative in managing client documentation for 100+ cases, meeting all IRCC and court-mandated deadlines through proactive organization, maintaining a flawless record of timely submissions and preventing processing backlogs
+- Translated and interpreted Spanish-English communications and legal documents for over 100+ clients, ensuring legal accuracy and clarity between attorney and client throughout case preparation
 
-### Journals
+### Private Contractor — Seasonal
+*Ulloa Solutions* — *Oshawa, Ontario*
 
-`1669`
-Newton Sir I, De analysi per æquationes numero terminorum infinitas. 
-
-`1669`
-Lectiones opticæ.
-
-etc. etc. etc.
-
-### Patents
-
-`2012`
-Infinitesimal calculus for solutions to physics problems, [SMBC](http://www.techdirt.com/articles/20121011/09312820678/if-patents-had-been-around-time-newton.shtml) patent 001
-
-
-## Occupation
-
-`1600`
-__Royal Mint__, London
-
-- Warden
-- Minted coins
-
-`1600`
-__Lucasian professor of Mathematics__, Cambridge University
-
-
-
-<!-- ### Footer
-
-Last updated: May 2013 -->
+- Delivered 100% of contract-based construction projects on schedule and according to client quality standards by working alongside project teams to optimize workflows and manage project deadlines
+- Built and maintained strong client relationships through consistent communication and reliable service across 100+ seasonal construction projects, driving repeat contracts and steady referral-based growth across multiple seasonal projects
+- Identified and mitigated high-impact risks for 50+ construction projects—including material availability and scheduling conflicts—implementing proactive solutions prevented delays and ensured 100% on-time project completion
